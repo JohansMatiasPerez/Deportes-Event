@@ -124,6 +124,8 @@
     </plurals>
     <string name="eventos_cargando">Cargando eventos…</string>
     <string name="reintentar">Reintentar</string>
+    <string name="tomar_foto">Tomar foto</string>
+    <string name="abriendo_camara">Abriendo cámara…</string>
     <string name="elegir_galeria">Elegir de galería</string>
     <string name="cargando_imagen">Preparando imagen…</string>
     <string name="portada_galeria">Portada de galería</string>
@@ -145,4 +147,11 @@
     <string name="chat_enviar">Enviar</string>
     <string name="chat_enviando">Enviando…</string>
     <string name="chat_tu">Tú</string>
+    <string name="publicacion_remota_pendiente">La publicación de eventos estará disponible en el próximo bloque.</string>
+    <string name="actualizar_eventos">Actualizar eventos</string>
+    <string name="detalle_cargando">Cargando evento…</string>
+    <string name="portada_imagen_evento">Imagen del evento</string>
+    <string name="sesion_recuperando">Recuperando tu sesión…</string>
+    <string name="sesion_reintentar">Reintentar</string>
+    <string name="sesion_otra_cuenta">Usar otra cuenta</string>
 </resources>

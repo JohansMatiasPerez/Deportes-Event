@@ -24,8 +24,8 @@ android {
         applicationId = "com.example.deportesevent"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
         manifestPlaceholders["MAPS_API_KEY"] = claveMaps
         buildConfigField("boolean", "MAPS_CONFIGURADO", claveMaps.isNotEmpty().toString())
 
@@ -35,8 +35,7 @@ android {
     buildTypes {
         release {
             optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                enable = false
             }
         }
     }
@@ -51,6 +50,9 @@ android {
 }
 
 dependencies {
+    implementation(libs.retrofit)
+    implementation(libs.retrofit.gson)
+    testImplementation(libs.okhttp.mockwebserver)
     implementation(libs.maps.compose)
     implementation(libs.coil.compose)
     implementation(libs.androidx.datastore.preferences)
@@ -66,6 +68,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
     implementation(libs.androidx.navigation.compose)
     testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
